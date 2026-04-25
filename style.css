@@ -1,0 +1,266 @@
+/* Reset default browser styles and apply consistent box sizing + font */
+* {
+  margin: 0; /* removes default spacing */
+  padding: 0; /* removes default padding */
+  box-sizing: border-box; /* includes padding/border in element size */
+  font-family: 'Inter', sans-serif; /* sets global font */
+}
+
+/* Body styling (main background + text color) */
+body {
+  background: #020617; /* dark background */
+  color: #e2e8f0; /* light text for contrast */
+}
+
+/* ================= NAVBAR ================= */
+
+/* Header layout using flexbox */
+header {
+  display: flex; /* horizontal layout */
+  justify-content: space-between; /* space between logo and nav */
+  align-items: center; /* vertically align items */
+  padding: 20px 8%; /* spacing inside header */
+  position: sticky; /* sticks to top when scrolling */
+  top: 0; /* position from top */
+  backdrop-filter: blur(10px); /* glass effect */
+  background: rgba(2, 6, 23, 0.7); /* semi-transparent background */
+}
+
+/* Logo styling */
+.logo {
+  font-weight: 800; /* bold text */
+  font-size: 1.6rem; /* larger size */
+  background: linear-gradient(90deg, #38bdf8, #6366f1); /* gradient color */
+  -webkit-background-clip: text; /* clips gradient to text */
+  -webkit-text-fill-color: transparent; /* makes gradient visible */
+}
+
+/* Navigation links */
+nav a {
+  margin-left: 25px; /* space between links */
+  text-decoration: none; /* removes underline */
+  color: #cbd5f5; /* light text color */
+  transition: 0.3s; /* smooth hover effect */
+  font-weight: 500;
+}
+
+/* Hover effect for links */
+nav a:hover {
+  color: #38bdf8; /* highlight color */
+}
+
+/* ================= HERO SECTION ================= */
+
+/* Hero section layout */
+.hero {
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  align-items: center;
+  text-align: center;
+  padding: 120px 20px 80px; /* large spacing */
+}
+
+/* Main heading */
+.hero h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  max-width: 800px;
+  background: linear-gradient(90deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hero paragraph */
+.hero p {
+  margin-top: 20px;
+  max-width: 600px;
+  color: #94a3b8;
+}
+
+/* Button container */
+.hero-buttons {
+  margin-top: 30px;
+}
+
+/* ================= BUTTONS ================= */
+
+/* Base button style */
+.btn {
+  padding: 14px 32px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: white;
+}
+
+/* Button hover effect */
+.btn:hover {
+  transform: translateY(-3px); /* moves button up */
+  box-shadow: 0 15px 30px rgba(56, 189, 248, 0.3); /* glow */
+}
+
+/* Primary button */
+.btn-primary {
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+}
+
+/* Secondary button */
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #334155;
+  color: #cbd5f5;
+}
+
+/* ================= FEATURES SECTION ================= */
+
+.features {
+  padding: 80px 8%;
+}
+
+/* Section heading */
+.features h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+/* Grid layout for cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* responsive columns */
+  gap: 30px;
+}
+
+/* Individual card styling */
+.card {
+  padding: 35px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #020617, #0f172a);
+  border: 1px solid #1e293b;
+  transition: 0.3s;
+  position: relative; /* used for absolute child */
+  overflow: hidden;
+}
+
+/* Decorative background effect (absolute positioning) */
+.card::before {
+  content: "";
+  position: absolute; /* positioned inside card */
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.15), transparent 60%);
+  top: -50%;
+  left: -50%;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+}
+
+/* Card heading */
+.card h3 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+/* Card text */
+.card p {
+  color: #94a3b8;
+}
+
+/* ================= CONTACT ================= */
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two columns */
+  gap: 50px;
+  padding: 60px 8%;
+}
+
+/* Left info section */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Info boxes */
+.info-box {
+  padding: 20px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #020617, #0f172a);
+  border: 1px solid #1e293b;
+}
+
+/* ================= FORM ================= */
+
+.form-box {
+  padding: 30px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #020617, #0f172a);
+  border: 1px solid #1e293b;
+}
+
+/* Input fields */
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #1e293b;
+  background: #020617;
+  color: white;
+}
+
+/* Focus effect */
+input:focus, textarea:focus {
+  border-color: #38bdf8;
+}
+
+/* ================= CTA ================= */
+
+.cta {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* ================= IMAGE ================= */
+
+.img {
+  display: block;
+  margin: 0 auto;
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+  border-top: 1px solid #1e293b;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet/mobile layout */
+@media(max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr; /* stack columns */
+  }
+}
+
+/* Smaller screens */
+@media(max-width: 768px) {
+  .hero h1 {
+    font-size: 2.4rem; /* smaller heading */
+  }
+}
